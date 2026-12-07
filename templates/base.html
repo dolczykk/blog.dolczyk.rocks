@@ -11,6 +11,8 @@
     <meta name="keywords" content="{% block keywords %}programming, software development, blog, tech{% endblock %}">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="{% block canonical %}{{ current_url | default(value=config.base_url) }}{% endblock %}">
+    <link rel="alternate" type="application/rss+xml" title="{{ config.title }} RSS" href="{{ get_url(path='rss.xml') }}">
+    <link rel="alternate" type="application/atom+xml" title="{{ config.title }} Atom" href="{{ get_url(path='atom.xml') }}">
 
     <meta property="og:type" content="{% block og_type %}website{% endblock %}">
     <meta property="og:url" content="{% block og_url %}{{ current_url | default(value=config.base_url) }}{% endblock %}">
