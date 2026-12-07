@@ -5,6 +5,7 @@ description = "Exploring business error handling, declarative validation, and ty
 
 [extra]
 tags = ["rust", "business", "software-engineering", "error-handling", "programming"]
+thumbnail = "img/blogs/handling-business-errors-in-rust.png"
 +++
 
 

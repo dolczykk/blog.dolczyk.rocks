@@ -5,6 +5,7 @@ description = "Understanding reflection in Rust"
 
 [extra]
 tags = ["rust", "reflection", "programming", "static-analysis", "metaprogramming"]
+thumbnail = "img/blogs/reflection-in-rust.png"
 +++
 
 Reflection is a key mechanism in languages with extensive runtime environments, such as C# or Java. It allows for inspection and modification of a program during its execution. However, in languages like Rust, which prioritize static analysis and performance, the situation looks different. Is reflection even possible in Rust?

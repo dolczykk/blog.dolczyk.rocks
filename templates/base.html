@@ -22,7 +22,7 @@
     <meta property="og:locale" content="en_US">
     {% block og_image %}{% endblock %}
     
-    <meta property="twitter:card" content="summary">
+    <meta name="twitter:card" content="{% block twitter_card %}summary{% endblock %}">
     <meta property="twitter:url" content="{% block twitter_url %}{{ current_url | default(value=config.base_url) }}{% endblock %}">
     <meta property="twitter:title" content="{% block twitter_title %}{{ config.title }}{% endblock %}">
     <meta property="twitter:description" content="{% block twitter_description %}{{ config.description }}{% endblock %}">

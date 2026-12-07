@@ -10,10 +10,21 @@
 {% block og_url %}{{ page.permalink }}{% endblock %}
 {% block og_title %}{{ page.title }}{% endblock %}
 {% block og_description %}{{ page.description | default(value=page.summary) | default(value="Read about " ~ page.title ~ " on Daniel Olczyk's programming blog") }}{% endblock %}
+{% block og_image %}
+    {% if page.extra.thumbnail %}
+    <meta property="og:image" content="{{ get_url(path=page.extra.thumbnail) }}">
+    {% endif %}
+{% endblock %}
 
+{% block twitter_card %}{% if page.extra.thumbnail %}summary_large_image{% else %}summary{% endif %}{% endblock %}
 {% block twitter_url %}{{ page.permalink }}{% endblock %}
 {% block twitter_title %}{{ page.title }}{% endblock %}
 {% block twitter_description %}{{ page.description | default(value=page.summary) | default(value="Read about " ~ page.title ~ " on Daniel Olczyk's programming blog") }}{% endblock %}
+{% block twitter_image %}
+    {% if page.extra.thumbnail %}
+    <meta name="twitter:image" content="{{ get_url(path=page.extra.thumbnail) }}">
+    {% endif %}
+{% endblock %}
 
 {% block schema_type %}BlogPosting{% endblock %}
 
